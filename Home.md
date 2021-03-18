@@ -1,2 +1,2 @@
-# Welcome to the SuperSearch Wiki!
-## We are discussing our push to make the internet secure!
+# Welcome to the SuperStyle Wiki!
+### Make your website look 100x better!
